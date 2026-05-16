@@ -1,0 +1,23 @@
+# Virtual environment
+venv/
+venv311/
+env/
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# Dataset files (too large for GitHub)
+data/raw/
+data/processed/
+
+# Reports
+reports/
+
+# OS files
+.DS_Store
+Thumbs.db  
